@@ -1,3 +1,13 @@
 {
-
+  "ERROR": {
+    "GLOBAL": {
+      "TITLE": "Application Error",
+      "UNEXPECTED": "An unexpected application error occurred. Please try again.",
+      "TABLE_COLUMN_NOT_FOUND": "A table column could not be displayed. Please contact the administrator.",
+      "UNDEFINED_PROPERTY": "The application attempted to access a property that does not exist.",
+      "NULL_PROPERTY": "The application attempted to access unavailable data.",
+      "NOT_A_FUNCTION": "The application attempted to execute an invalid operation.",
+      "MAX_CALL_STACK": "The application encountered an unexpected recursive operation."
+    }
+  }
 }
